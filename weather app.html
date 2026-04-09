@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weather App</title>
+    <link rel="icon" href="img/clear.png" />
+    <link rel="stylesheet" href="css/weather.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div id="outer" align="center">
+      <h1>Weather</h1>
+      <input type="text" name="" id="city" placeholder="Enter Value" />
+      <button id="btn" onclick="weather()">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <br />
+      <img src="img/clear.png" alt="" srcset="" id="img" />
+      <h3 id="cn">Akbarpur</h3>
+      <span id="temp">Temp:- 30°C</span>
+      <div id="bottom">
+        <div id="left">
+          <img src="img/wind.png" alt="" />
+          <p id="ws">Wind Speed:- 7KM</p>
+        </div>
+        <div id="right">
+          <img src="img/humidity.png" alt="" />
+          <p id="hdty">Humidity - 20%</p>
+        </div>
+      </div>
+    </div>
+    async used in this program
+    <script src="js/weather.js"></script>
+  </body>
+</html>
